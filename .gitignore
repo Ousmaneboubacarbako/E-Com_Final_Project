@@ -1,0 +1,61 @@
+# PHP MVC E-Commerce - Git Ignore
+
+# Uploaded files
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/brands/
+public/uploads/brands/*
+!public/uploads/brands/.gitkeep
+!public/uploads/products/
+public/uploads/products/*
+!public/uploads/products/.gitkeep
+
+# Vendor (if using Composer)
+vendor/
+
+# Configuration (sensitive)
+app/config/database.php
+app/config/paystack.php
+app/config/mail.php
+.env
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+storage/logs/
+
+# Cache
+cache/
+storage/cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backups
+*.bak
+*.backup
+*.sql.gz
+
+# Node (if using for frontend build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+dist/
+build/
