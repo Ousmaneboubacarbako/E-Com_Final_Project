@@ -58,14 +58,13 @@ The schema creates tables with the `ecom_` prefix, such as `ecom_products` and
 `ecom_orders`. It does not insert customer, admin, or product data.
 
 If using a school-provided database that already contains tables, export a full
-backup first. Select the assigned database and import
-`database/schema_shared_host.sql`. It creates the separate `ecom_` tables while
-leaving existing unprefixed tables untouched.
+backup first. Select the assigned database and import `database/schema.sql`.
+It creates the separate `ecom_` tables while leaving existing unprefixed tables
+untouched.
 
-For either setup, configure the application to use the `ecom_` table prefix.
-Do not run the older unprefixed `database/add_*.sql` migrations against the
-school-provided tables. Do not run `database/convert_prices_usd_to_ghs_11_82.sql`
-against this prefixed setup; it targets unprefixed tables.
+Configure the application to use the `ecom_` table prefix. The repository
+contains only this database schema; it does not include separate migration
+scripts.
 
 ### 3. Configure the database connection
 
@@ -148,9 +147,9 @@ not sent unless the site URL uses HTTPS. `mail.php` is ignored by Git; do not
 commit private mail settings. PHP `mail()` may not be enabled by default on
 XAMPP or every shared host, so verify delivery with the hosting provider.
 
-For an existing `ecom_` database, run `database/add_password_resets.sql` once
-in phpMyAdmin before using password recovery. A fresh schema already includes
-the reset table.
+The schema includes the password reset table. If the `ecom_` tables already
+exist, importing `database/schema.sql` again creates any missing tables and
+leaves existing tables untouched.
 
 ### 8. Create the first admin account
 
@@ -228,7 +227,7 @@ app/
   core/         Router, database, base controller/model, and uploads
   models/       Database operations and business rules
   views/        Storefront, account, checkout, and admin templates
-database/      Database schemas and migration scripts
+database/      Database schema
 public/
   css/          Compiled Tailwind stylesheet
   uploads/      Product and brand media
