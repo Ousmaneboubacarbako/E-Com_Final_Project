@@ -39,7 +39,11 @@
 
             <div class="flex items-baseline gap-4 mb-6">
                 <span class="text-4xl font-bold text-blue-600">
-                    GHS <?= number_format($product['price'], 2) ?>
+                    <?php if (isset($product['price']) && is_numeric($product['price'])): ?>
+                        GHS <?= number_format((float)$product['price'], 2) ?>
+                    <?php else: ?>
+                        <span class="text-base text-gray-500">Price unavailable</span>
+                    <?php endif; ?>
                 </span>
                 <?php if ($product['stock_quantity'] > 0): ?>
                     <span class="text-green-600 font-semibold">
@@ -60,7 +64,7 @@
             </div>
 
             <div class="mb-6">
-                <p class="text-sm text-gray-600">SKU: <?= htmlspecialchars($product['sku']) ?></p>
+                <p class="text-sm text-gray-600">SKU: <?= htmlspecialchars($product['sku'] ?? 'N/A') ?></p>
             </div>
 
             <?php if ($isCustomer): ?>
@@ -86,7 +90,7 @@
             <?php endif; ?>
 
             <!-- Add to Cart Form -->
-            <?php if ($product['stock_quantity'] > 0): ?>
+            <?php if (!empty($product['variant_id']) && (int)($product['stock_quantity'] ?? 0) > 0): ?>
                 <form method="POST" action="<?= BASE_URL ?>/cart/add" class="space-y-4" data-cart-add>
                     <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken, ENT_QUOTES, 'UTF-8') ?>">
                     <input type="hidden" name="product_id" value="<?= $product['id'] ?>">
@@ -215,7 +219,11 @@
                                     </a>
                                 </h3>
                                 <p class="text-blue-600 font-bold">
-                                    GHS <?= number_format($related['price'], 2) ?>
+                                    <?php if (isset($related['price']) && is_numeric($related['price'])): ?>
+                                        GHS <?= number_format((float)$related['price'], 2) ?>
+                                    <?php else: ?>
+                                        <span class="text-sm text-gray-500">Price unavailable</span>
+                                    <?php endif; ?>
                                 </p>
                             </div>
                         </div>

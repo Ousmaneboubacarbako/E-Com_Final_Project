@@ -76,7 +76,11 @@
 
                     <div class="flex flex-wrap justify-between items-center gap-2">
                         <span class="text-2xl font-bold text-blue-600">
-                            GHS <?= number_format($product['price'], 2) ?>
+                            <?php if (isset($product['price']) && is_numeric($product['price'])): ?>
+                                GHS <?= number_format((float)$product['price'], 2) ?>
+                            <?php else: ?>
+                                <span class="text-sm text-gray-500">Price unavailable</span>
+                            <?php endif; ?>
                         </span>
                         <div class="flex gap-2">
                             <a href="<?= BASE_URL ?>/product/<?= htmlspecialchars($product['slug']) ?>"
