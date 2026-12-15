@@ -1,6 +1,16 @@
 -- Install these tables inside the selected hosting database.
 -- Existing unprefixed tables and their data are left untouched.
 -- Configure app/config/database.php with table_prefix = 'ecom_'.
+-- AI Contribution: 50%
+-- Independent Contribution: 50%
+--
+-- AI-assisted sections:
+-- - The ecom_-prefixed application schema and related table definitions.
+--
+-- Independently developed:
+-- - The requirement to preserve existing host tables and the database
+--   deployment constraints, plus review of the schema.
+--
 
 CREATE TABLE IF NOT EXISTS ecom_users (
     id INT AUTO_INCREMENT PRIMARY KEY,

@@ -2,6 +2,18 @@
 /**
  * E-Commerce Application Entry Point
  * Front Controller Pattern
+ *
+ * AI Contribution: 45%
+ * Independent Contribution: 55%
+ *
+ * AI-assisted sections:
+ * - Selected route wiring and feature integration, including password
+ *   recovery.
+ *
+ * Independently developed:
+ * - The required application flows, deployment configuration decisions, and
+ *   review and testing of the integration.
+ *
  */
 
 // Start session

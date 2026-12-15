@@ -1,4 +1,19 @@
 <?php
+/*
+ * AI Contribution: 45%
+ * Independent Contribution: 55%
+ * AI-assisted sections:
+ * - Selected authentication, password-recovery, and checkout controller
+ *   behavior.
+ * - Refinement of selected request handling and validation.
+ *
+ * Independently developed:
+ * - The project requirements and expected user flows.
+ * - Existing application behavior, integration decisions, and review/testing
+ *   of AI-assisted changes.
+ *
+ * These are approximate folder-level estimates, not line-count measurements.
+ */
 namespace Controllers;
 
 use Core\Controller;

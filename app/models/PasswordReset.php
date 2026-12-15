@@ -1,4 +1,20 @@
 <?php
+/*
+ * AI Contribution: 50%
+ * Independent Contribution: 50%
+ *
+ * AI-assisted sections:
+ * - Password-reset token storage, expiry, single-use handling, request
+ *   limiting, and password-update persistence.
+ * - Selected database access and prefix-aware query changes.
+ *
+ * Independently developed:
+ * - The requirement for password recovery and the application's data and
+ *   deployment constraints.
+ * - Review and testing of the resulting behavior.
+ *
+ * These are approximate folder-level estimates, not line-count measurements.
+ */
 namespace Models;
 
 use Core\Model;

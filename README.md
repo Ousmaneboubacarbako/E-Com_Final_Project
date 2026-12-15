@@ -17,6 +17,17 @@ Administrators can manage the catalog and orders through a protected dashboard.
 - One-time, expiring password reset links
 - Locally compiled Tailwind CSS
 
+## AI-use declaration
+
+AI tools assisted with selected implementation and refinement across the
+project; they did not independently create or verify the entire application.
+I provided requirements and deployment constraints, made
+product and design decisions, and reviewed and tested AI-assisted changes.
+Folder-level declarations in representative source files describe where AI
+contributed. They are scoped to the listed folders and do not claim that every
+line in those folders was AI-generated. Percentages are approximate estimates
+of each folder's contribution, not measurements based on lines of code.
+
 ## Technology
 
 - PHP 7.4 or newer, using a lightweight MVC structure

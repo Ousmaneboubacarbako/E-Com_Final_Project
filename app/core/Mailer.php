@@ -1,4 +1,18 @@
 <?php
+/*
+ * AI Contribution: 60%
+ * Independent Contribution: 40%
+ *
+ * AI-assisted sections:
+ * - The password-reset mail sender and its configuration checks.
+ * - Selected shared database and request-flow infrastructure.
+ *
+ * Independently developed:
+ * - The decision to use the host's PHP mail transport and the deployment
+ *   constraints for sender configuration.
+ * - Review and testing of the implementation.
+ *
+ */
 namespace Core;
 
 /**

@@ -1,5 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+AI Contribution: 45%
+Independent Contribution: 55%
+
+AI-assisted sections:
+- Selected password-recovery forms and product-price fallbacks.
+- Template formatting and presentation refinements.
+
+Independently developed:
+- Original visual direction and page structure.
+- Interface requirements and user experience decisions.
+- Review and testing of updated templates.
+
+-->
 
 <head>
     <meta charset="UTF-8">

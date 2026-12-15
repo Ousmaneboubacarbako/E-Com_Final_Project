@@ -1,3 +1,16 @@
+/*
+ * AI Contribution: 60%
+ * Independent Contribution: 40%
+ *
+ * AI-assisted sections:
+ * - The local Tailwind build setup and generated stylesheet workflow.
+ *
+ * Independently developed:
+ * - The requirement to retain the existing visual design and review of the
+ *   rendered output.
+ *
+ * public/css/app.css is generated from this source.
+ */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
